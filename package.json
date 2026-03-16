@@ -9,13 +9,19 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "csv-stringify": "^6.6.0",
+    "firebase-admin": "^13.7.0",
+    "jsonwebtoken": "^9.0.3",
     "next": "16.1.6",
+    "pdfkit": "^0.18.0",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.3",
+    "zod": "^4.3.6"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
+    "@types/pdfkit": "^0.17.5",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
